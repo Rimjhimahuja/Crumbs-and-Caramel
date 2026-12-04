@@ -373,7 +373,7 @@ let activeCategory = "all";
       "Estimated Total: Rs. " + grandTotal + "\n\n" +
       "(Please confirm availability and final order details.)";
 
-    const waUrl = "https://wa.me" + OWNER_WHATSAPP_NUMBER + "?text=" + encodeURIComponent(fullMessage);
+    const waUrl = "https://wa.me/" + OWNER_WHATSAPP_NUMBER + "?text=" + encodeURIComponent(fullMessage);
     window.open(waUrl, "_blank");
   });
 
@@ -398,7 +398,7 @@ let activeCategory = "all";
       "Flavour & Weight: " + (enquiryFlavour === "" ? "Open to suggestions" : enquiryFlavour) + "\n" +
       "Event Date: " + enquiryDate;
 
-    const enquiryUrl = "https://wa.me" + OWNER_WHATSAPP_NUMBER + "?text=" + encodeURIComponent(enquiryText);
+    const enquiryUrl = "https://wa.me/" + OWNER_WHATSAPP_NUMBER + "?text=" + encodeURIComponent(enquiryText);
     window.open(enquiryUrl, "_blank");
   });
 
