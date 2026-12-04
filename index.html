@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crumbs &amp; Caramel — Desserts &amp; More</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link">
+        <img src="images/logo.png" alt="Crumbs and Caramel Bakery Logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-title">Crumbs &amp; Caramel</span>
+          <span class="brand-subtitle">Desserts &amp; More</span>
+        </div>
+      </a>
+
+      <button type="button" class="nav-toggle-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+        Menu
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-btn" id="themeToggleBtn" aria-label="Switch Day or Night Theme">
+          Night Mode
+        </button>
+        <button type="button" class="cart-header-btn" id="openCartBtn" aria-label="Open Shopping Cart">
+          Cart (<span id="headerCartCount">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="editorial-tag">Handcrafted Homegrown Bakery</span>
+          <h1 class="hero-heading">Sweet moments baked with <span>love &amp; caramel.</span></h1>
+          <p class="hero-description">
+            Welcome to Crumbs &amp; Caramel — Desserts &amp; More. From velvety celebration cakes and fudgy brownie boxes to loaded cookies and dessert tins, every treat is freshly baked in our kitchen for your sweetest occasions.
+          </p>
+          <div class="hero-buttons">
+            <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            <a href="#cart-checkout" class="btn btn-secondary">Order Now</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="editorial-frame">
+            <img src="images/cake-blush-anniversary.jpg" alt="Blush pink textured celebration cake with white roses and gold spheres" class="hero-img">
+            <div class="photo-caption">Custom Celebration Cakes &bull; Handcrafted to Order</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="editorial-frame">
+            <img src="images/brownies-box.jpg" alt="Box of nine fudgy chocolate and caramel drizzled brownies" class="about-img">
+            <div class="photo-caption">Small-Batch Fudgy Brownies</div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="editorial-tag">Our Story</span>
+          <h2 class="section-heading">From our kitchen to your hearts</h2>
+          <p class="about-paragraph">
+            Crumbs&amp;Caramel started as a little hobby, with a love for baking and creating sweet treats. What began with experimenting in our home kitchen soon turned into a passion, bringing our first orders, happy customers and endless learning.
+          </p>
+          <p class="about-paragraph">
+            Today, that little hobby has grown into a homegrown baking business where every creation is made with love, creativity and a whole lot of passion.
+          </p>
+          <p class="about-highlight">
+            From our kitchen to your hearts, this is just the beginning!
+          </p>
+
+          <ul class="values-list">
+            <li>Freshly Baked Small Batches</li>
+            <li>Handcrafted Designs</li>
+            <li>Made with Love &amp; Creativity</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+    
+    <section class="signature-section" id="signature">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="editorial-tag">Customer Favourites</span>
+          <h2 class="section-heading">Signature Desserts</h2>
+          <p class="section-subtext">Our most-loved bakes, ready to add directly to your order.</p>
+        </div>
+
+        <div class="signature-grid">
+          <article class="product-card">
+            <img src="images/cake-blush-anniversary.jpg" alt="Biscoff Cake" class="product-img">
+            <div class="product-body">
+              <span class="product-category-badge">Signature Cake</span>
+              <h3 class="product-title">Biscoff Cake</h3>
+              <p class="product-desc">Rich spiced caramel biscuit sponge layered with smooth Biscoff cream.</p>
+              <div class="product-footer">
+                <span class="product-price">&#8377;500</span>
+                <button type="button" class="btn btn-small add-to-cart-btn" data-id="cake-biscoff" data-name="Biscoff Cake" data-price="500">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="images/cake-white-floral.jpg" alt="Caramel Truffle Cake" class="product-img">
+            <div class="product-body">
+              <span class="product-category-badge">Signature Cake</span>
+              <h3 class="product-title">Caramel Truffle Cake</h3>
+              <p class="product-desc">Decadent chocolate truffle paired with silky homemade caramel drizzle.</p>
+              <div class="product-footer">
+                <span class="product-price">&#8377;600</span>
+                <button type="button" class="btn btn-small add-to-cart-btn" data-id="cake-caramel-truffle" data-name="Caramel Truffle Cake" data-price="600">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="images/brownies-box.jpg" alt="Brownies Box of 4 pieces" class="product-img">
+            <div class="product-body">
+              <span class="product-category-badge">Brownies</span>
+              <h3 class="product-title">Brownies Box (4 pcs)</h3>
+              <p class="product-desc">Fudgy, crackle-top chocolate brownies with rich assorted toppings.</p>
+              <div class="product-footer">
+                <span class="product-price">&#8377;350</span>
+                <button type="button" class="btn btn-small add-to-cart-btn" data-id="brownie-box-4" data-name="Brownies Box (4 pcs)" data-price="350">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="images/cookies-plate.jpg" alt="Nutella Stuffed Cookie" class="product-img">
+            <div class="product-body">
+              <span class="product-category-badge">Cookie</span>
+              <h3 class="product-title">Nutella Stuffed Cookie</h3>
+              <p class="product-desc">Thick, soft-baked chocolate cookie hiding a gooey Nutella centre.</p>
+              <div class="product-footer">
+                <span class="product-price">&#8377;60</span>
+                <button type="button" class="btn btn-small add-to-cart-btn" data-id="cookie-nutella" data-name="Nutella Stuffed Cookie" data-price="60">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="editorial-tag">Bakehouse Catalogue</span>
+          <h2 class="section-heading">Full Dessert Menu</h2>
+          <p class="section-subtext">Filter by category or search by flavour to build your box.</p>
+        </div>
+
+        <div class="menu-controls">
+          <div class="search-box-wrap">
+            <label for="menuSearchInput" class="sr-only">Search menu items</label>
+            <input type="text" id="menuSearchInput" class="form-input" placeholder="Search cakes, brownies, cookies, tins...">
+          </div>
+
+          <div class="category-filters" id="categoryFilterBar">
+            <button type="button" class="filter-btn active-filter" data-category="all">All</button>
+            <button type="button" class="filter-btn" data-category="cakes">Cakes</button>
+            <button type="button" class="filter-btn" data-category="brownies">Brownies</button>
+            <button type="button" class="filter-btn" data-category="cookies">Cookies</button>
+            <button type="button" class="filter-btn" data-category="specials">Specials (Tins)</button>
+          </div>
+        </div>
+
+        <div class="flavours-banner">
+          <strong>Available Tin Flavours:</strong> Nutella &bull; Biscoff &bull; Dark Chocolate &bull; Pistachio &bull; Milk Chocolate &bull; Triple Chocolate
+          <br>
+          <span class="banner-note">(Mention your preferred tin flavour in the order notes below!)</span>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+        <p class="empty-search-msg hidden" id="noMenuResults">No desserts match your search. Try another keyword or click "All".</p>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+  
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="editorial-tag">Fresh From The Oven</span>
+          <h2 class="section-heading">Our Dessert Gallery</h2>
+          <p class="section-subtext">Real bakes, custom toppers, and sweet packaging from Crumbs &amp; Caramel.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="images/cake-blush-anniversary.jpg" alt="Pastel blush pink fluted anniversary cake with white roses and gold spheres" class="gallery-img">
+            <figcaption class="gallery-caption">Blush Rose &amp; Gold Anniversary Cake</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/cake-white-floral.jpg" alt="White textured buttercream anniversary cake with pink flowers and gold spheres" class="gallery-img">
+            <figcaption class="gallery-caption">Textured Floral Celebration Cake</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/cake-blue-birthday.jpg" alt="Sky blue vintage piped birthday cake with pink mini flowers" class="gallery-img">
+            <figcaption class="gallery-caption">Vintage Piped Birthday Cake</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/brownies-box.jpg" alt="Assorted chocolate and caramel drizzled brownies in a gift box" class="gallery-img">
+            <figcaption class="gallery-caption">Loaded Chocolate &amp; Biscoff Brownies</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/cookies-plate.jpg" alt="Three thick chocolate crinkle cookies on a heart plate" class="gallery-img">
+            <figcaption class="gallery-caption">Chunky Soft-Baked Cookies</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/cookie-truck-pack.jpg" alt="Cookies packed in a green and white food truck pouch" class="gallery-img">
+            <figcaption class="gallery-caption">Cute Cookie Truck Packaging</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="why-section" id="why-us">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="editorial-tag">The Crumbs &amp; Caramel Promise</span>
+          <h2 class="section-heading">Why Choose Us</h2>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <span class="why-number">01</span>
+            <h3>Freshly Prepared Desserts</h3>
+            <p>[TO REPLACE: Short note about baking each order fresh upon request.]</p>
+          </div>
+          <div class="why-card">
+            <span class="why-number">02</span>
+            <h3>Quality Ingredients</h3>
+            <p>[TO REPLACE: Short note about using rich chocolate, real butter, and trusted toppings.]</p>
+          </div>
+          <div class="why-card">
+            <span class="why-number">03</span>
+            <h3>Beautiful Presentation</h3>
+            <p>[TO REPLACE: Short note about neat piping, gift-ready boxes, and cute pouches.]</p>
+          </div>
+          <div class="why-card">
+            <span class="why-number">04</span>
+            <h3>Customisation</h3>
+            <p>[TO REPLACE: Short note about custom colours, toppers, and flavours for special days.]</p>
+          </div>
+          <div class="why-card">
+            <span class="why-number">05</span>
+            <h3>Customer Satisfaction</h3>
+            <p>[TO REPLACE: Short note about personal care given to every homegrown order.]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="editorial-tag">Sweet Words</span>
+          <h2 class="section-heading">Customer Reviews</h2>
+          <p class="section-subtext">Sample review placeholders shown below until genuine customer testimonials are added.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <span class="placeholder-badge">Sample Placeholder Review</span>
+            <p class="review-text">"[TO REPLACE: Genuine customer review about cake taste, freshness, and design.]"</p>
+            <span class="review-author">&mdash; [Customer Name Placeholder]</span>
+          </article>
+
+          <article class="review-card">
+            <span class="placeholder-badge">Sample Placeholder Review</span>
+            <p class="review-text">"[TO REPLACE: Genuine customer review about the brownies box and cookies.]"</p>
+            <span class="review-author">&mdash; [Customer Name Placeholder]</span>
+          </article>
+
+          <article class="review-card">
+            <span class="placeholder-badge">Sample Placeholder Review</span>
+            <p class="review-text">"[TO REPLACE: Genuine customer review about custom cake ordering experience.]"</p>
+            <span class="review-author">&mdash; [Customer Name Placeholder]</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="checkout-section" id="cart-checkout">
+      <div class="container checkout-grid">
+        <div class="cart-panel">
+          <span class="editorial-tag">Your Sweet Box</span>
+          <h2 class="section-heading">Shopping Cart</h2>
+          <p class="panel-note">Review your selected desserts and adjust quantities before sending on WhatsApp.</p>
+
+          <div class="cart-items-list" id="cartItemsContainer">
+            <p class="empty-cart-text">Your cart is currently empty. Add treats from the menu above!</p>
+          </div>
+
+          <div class="cart-summary-box">
+            <div class="summary-row">
+              <span>Total Items:</span>
+              <strong id="cartTotalItems">0</strong>
+            </div>
+            <div class="summary-row">
+              <span>Subtotal:</span>
+              <strong>&#8377;<span id="cartSubtotal">0</span></strong>
+            </div>
+            <div class="summary-row total-row">
+              <span>Estimated Total:</span>
+              <strong>&#8377;<span id="cartGrandTotal">0</span></strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="whatsapp-panel">
+          <span class="editorial-tag">Direct WhatsApp Order</span>
+          <h2 class="section-heading">Order Details</h2>
+          <p class="panel-note">
+            No online payment is collected here. Clicking below prepares a prefilled WhatsApp message for you to review and send. <strong>The bakery owner will confirm your order and availability separately on WhatsApp.</strong>
+          </p>
+
+          <form class="order-form" id="whatsappOrderForm">
+            <div class="form-group">
+              <label for="custName">Your Name *</label>
+              <input type="text" id="custName" name="custName" class="form-input" placeholder="Enter your full name" required minlength="2" maxlength="60">
+            </div>
+
+            <div class="form-group">
+              <label for="custPhone">Contact Number *</label>
+              <input type="text" id="custPhone" name="custPhone" class="form-input" placeholder="Enter 10-digit mobile number" required minlength="10" maxlength="15">
+            </div>
+
+            <div class="form-group">
+              <span class="form-label-block">Order Preference *</span>
+              <div class="radio-row">
+                <label class="radio-label">
+                  <input type="radio" name="orderType" value="Pickup" checked> Pickup
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="orderType" value="Delivery"> Delivery
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="orderDate">Preferred Date (DD/MM/YYYY) *</label>
+              <input type="text" id="orderDate" name="orderDate" class="form-input" placeholder="e.g., 15/12/2026" required maxlength="20">
+            </div>
+
+            <div class="form-group">
+              <label for="orderNotes">Special Instructions / Tin Flavours / Address</label>
+              <input type="text" id="orderNotes" name="orderNotes" class="form-input" placeholder="e.g., Nutella Brownie Tin, delivery area, cake message" maxlength="150">
+            </div>
+
+            <p class="form-feedback" id="orderFeedbackMsg"></p>
+
+            <button type="button" class="btn btn-primary btn-full" id="sendWhatsappOrderBtn">
+              Review &amp; Send Order on WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="custom-cake-section" id="custom-cake">
+      <div class="container custom-grid">
+        <div class="custom-info">
+          <span class="editorial-tag">Bespoke Celebrations</span>
+          <h2 class="section-heading">Custom Cake Enquiry</h2>
+          <p class="about-paragraph">
+            Planning a birthday, anniversary, or milestone celebration? Share your cake theme, preferred flavour, and date, and we will discuss custom designs with you on WhatsApp.
+          </p>
+          <div class="editorial-frame">
+            <img src="images/cake-blue-birthday.jpg" alt="Custom sky blue vintage birthday cake in clear box" class="custom-img">
+          </div>
+        </div>
+
+        <div class="custom-form-card">
+          <h3>Request a Custom Cake Quote</h3>
+          <form class="order-form" id="customCakeForm">
+            <div class="form-group">
+              <label for="enquiryName">Your Name *</label>
+              <input type="text" id="enquiryName" name="enquiryName" class="form-input" placeholder="Your name" required maxlength="60">
+            </div>
+
+            <div class="form-group">
+              <label for="enquiryOccasion">Occasion &amp; Theme *</label>
+              <input type="text" id="enquiryOccasion" name="enquiryOccasion" class="form-input" placeholder="e.g., Anniversary, Vintage Floral, Pastel Pink" required maxlength="100">
+            </div>
+
+            <div class="form-group">
+              <label for="enquiryFlavour">Preferred Flavour &amp; Approx. Weight</label>
+              <input type="text" id="enquiryFlavour" name="enquiryFlavour" class="form-input" placeholder="e.g., Caramel Truffle, 1 kg" maxlength="80">
+            </div>
+
+            <div class="form-group">
+              <label for="enquiryDate">Event Date *</label>
+              <input type="text" id="enquiryDate" name="enquiryDate" class="form-input" placeholder="e.g., 20/12/2026" required maxlength="20">
+            </div>
+
+            <p class="form-feedback" id="enquiryFeedbackMsg"></p>
+
+            <button type="button" class="btn btn-secondary btn-full" id="sendEnquiryBtn">
+              Send Custom Enquiry on WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="editorial-tag">Get In Touch</span>
+          <h2 class="section-heading">Contact &amp; Pickup Location</h2>
+          <p class="section-subtext">Replace the bracketed placeholders below with your official bakery details.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Kitchen / Pickup Address</h3>
+            <p>[TO REPLACE: Bakery Street Address, Area, City, PIN Code]</p>
+          </div>
+          <div class="contact-card">
+            <h3>Phone &amp; WhatsApp</h3>
+            <p>Phone: [TO REPLACE: +91 XXXXX XXXXX]</p>
+            <p>WhatsApp: [TO REPLACE: +91 XXXXX XXXXX]</p>
+          </div>
+          <div class="contact-card">
+            <h3>Email &amp; Hours</h3>
+            <p>Email: [TO REPLACE: hello@crumbsandcaramel.com]</p>
+            <p>Hours: [TO REPLACE: Mon–Sun, 10:00 AM – 8:00 PM]</p>
+          </div>
+          <div class="contact-card">
+            <h3>Social Media</h3>
+            <p>Instagram: <a href="#contact" class="inline-link">[TO REPLACE: @crumbsandcaramel]</a></p>
+            <p>Facebook: <a href="#contact" class="inline-link">[TO REPLACE: Crumbs &amp; Caramel]</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Crumbs and Caramel Logo" class="footer-logo">
+        <h3>Crumbs &amp; Caramel</h3>
+        <p>Desserts &amp; More &bull; Baked with love in small batches.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Full Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#cart-checkout">Cart &amp; Order</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Placeholders</h4>
+        <p>[TO REPLACE: City / Pickup Location]</p>
+        <p>[TO REPLACE: +91 XXXXX XXXXX]</p>
+        <p>[TO REPLACE: @crumbsandcaramel]</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Crumbs &amp; Caramel &mdash; Desserts &amp; More. Academic Web Development Project.</p>
+      <a href="#top" class="back-top-link">Back to Top &uarr;</a>
+    </div>
+  </footer>
+  
+  <script src="script.js"></script>
+</body>
+</html>
+
+    
+    
