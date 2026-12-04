@@ -141,9 +141,9 @@ let activeCategory = "all";
   themeToggleBtn.addEventListener("click", function () {
     document.body.classList.toggle("night-theme");
     if (document.body.classList.contains("night-theme")) {
-      themeToggleBtn.textContent = "Day Mode";
+      themeToggleBtn.textContent = "Light Mode";
     } else {
-      themeToggleBtn.textContent = "Night Mode";
+      themeToggleBtn.textContent = "Dark Mode";
     }
   });
 
