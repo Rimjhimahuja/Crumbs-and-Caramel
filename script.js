@@ -1,15 +1,12 @@
 
-const OWNER_WHATSAPP_NUMBER = "910000000000";
+const OWNER_WHATSAPP_NUMBER = "918279260664";
 
-// Complete Menu Items Array
 const menuItems = [
-  // CAKES
   {
     id: "cake-biscoff",
     name: "Biscoff Cake",
     category: "cakes",
     price: 500,
-    image: "images/cake-blush-anniversary.jpg",
     description: "Soft sponge layered with creamy spiced Lotus Biscoff frosting."
   },
   {
@@ -17,7 +14,6 @@ const menuItems = [
     name: "Truffle Cake",
     category: "cakes",
     price: 550,
-    image: "images/cake-white-floral.jpg",
     description: "Rich chocolate sponge layered with silky dark chocolate ganache."
   },
   {
@@ -25,7 +21,6 @@ const menuItems = [
     name: "Red Velvet Cake",
     category: "cakes",
     price: 550,
-    image: "images/cake-blush-anniversary.jpg",
     description: "Classic crimson velvet sponge paired with smooth cream frosting."
   },
   {
@@ -33,7 +28,6 @@ const menuItems = [
     name: "Caramel Crunch Cake",
     category: "cakes",
     price: 550,
-    image: "images/cake-white-floral.jpg",
     description: "Sweet golden caramel cream layered with crunchy praline bits."
   },
   {
@@ -41,7 +35,6 @@ const menuItems = [
     name: "Biscoff Truffle Cake",
     category: "cakes",
     price: 500,
-    image: "images/cake-blue-birthday.jpg",
     description: "Decadent chocolate truffle blended with caramelized Biscoff."
   },
   {
@@ -49,7 +42,6 @@ const menuItems = [
     name: "Caramel Truffle Cake",
     category: "cakes",
     price: 600,
-    image: "images/cake-white-floral.jpg",
     description: "Velvety chocolate truffle finished with homemade caramel drizzle."
   },
   {
@@ -57,7 +49,6 @@ const menuItems = [
     name: "Roasted Almond with Caramel Cake",
     category: "cakes",
     price: 650,
-    image: "images/cake-blush-anniversary.jpg",
     description: "Toasted crunchy almonds folded into rich caramel cream layers."
   },
   {
@@ -65,7 +56,6 @@ const menuItems = [
     name: "Butterscotch Cake",
     category: "cakes",
     price: 450,
-    image: "images/cake-blue-birthday.jpg",
     description: "Light vanilla sponge with classic butterscotch cream and crunch."
   },
   {
@@ -73,27 +63,20 @@ const menuItems = [
     name: "Chocolate Cake",
     category: "cakes",
     price: 450,
-    image: "images/cake-white-floral.jpg",
     description: "All-time favourite moist chocolate cake with smooth cocoa frosting."
   },
-
-  // BROWNIES
   {
     id: "brownie-box-4",
     name: "Brownies Box (4 pcs)",
     category: "brownies",
     price: 350,
-    image: "images/brownies-box.jpg",
     description: "Box of 4 fudgy brownies (starting from Rs. 350) topped with indulgent spreads."
   },
-
-  // COOKIES
   {
     id: "cookie-nutella",
     name: "Nutella Stuffed Cookie",
     category: "cookies",
     price: 60,
-    image: "images/cookies-plate.jpg",
     description: "Chunky soft-baked cookie filled with a gooey Nutella centre."
   },
   {
@@ -101,7 +84,6 @@ const menuItems = [
     name: "Biscoff Caramel Cookie",
     category: "cookies",
     price: 60,
-    image: "images/cookies-plate.jpg",
     description: "Warm cookie loaded with Biscoff spread and sweet caramel notes."
   },
   {
@@ -109,7 +91,6 @@ const menuItems = [
     name: "Cookie n Creme Cookie",
     category: "cookies",
     price: 50,
-    image: "images/cookies-plate.jpg",
     description: "Creamy white chocolate and crushed chocolate biscuit chunks."
   },
   {
@@ -117,7 +98,6 @@ const menuItems = [
     name: "Double Chocochip Cookie",
     category: "cookies",
     price: 50,
-    image: "images/cookies-plate.jpg",
     description: "Rich cocoa cookie dough packed with melty chocolate chips."
   },
   {
@@ -125,17 +105,13 @@ const menuItems = [
     name: "Triple Chocolate Cookie",
     category: "cookies",
     price: 60,
-    image: "images/cookies-plate.jpg",
     description: "Loaded with dark, milk, and white chocolate chunks in every bite."
   },
-
-  // SPECIALS (LOWER PRICE SET)
   {
     id: "tin-brownie",
     name: "Brownie Tin",
     category: "specials",
     price: 180,
-    image: "images/brownies-box.jpg",
     description: "Gifting brownie tin (Rs. 180-200). Flavours: Nutella, Biscoff, Dark Chocolate, Pistachio, Milk Chocolate, Triple Chocolate."
   },
   {
@@ -143,18 +119,14 @@ const menuItems = [
     name: "Cookie Tin",
     category: "specials",
     price: 240,
-    image: "images/cookie-truck-pack.jpg",
     description: "Assorted mini cookie tin (Rs. 240-250). Flavours: Nutella, Biscoff, Dark Chocolate, Pistachio, Milk Chocolate, Triple Chocolate."
   }
 ];
 
-// Shopping Cart State (In-Memory Array Only)
 let cart = [];
 let activeCategory = "all";
 
-
-document.addEventListener("DOMContentLoaded", function () {
-  
+      document.addEventListener("DOMContentLoaded", function () {
   const themeToggleBtn = document.getElementById("themeToggleBtn");
   const mobileMenuBtn = document.getElementById("mobileMenuBtn");
   const mainNav = document.getElementById("mainNav");
@@ -166,7 +138,6 @@ document.addEventListener("DOMContentLoaded", function () {
   const sendWhatsappOrderBtn = document.getElementById("sendWhatsappOrderBtn");
   const sendEnquiryBtn = document.getElementById("sendEnquiryBtn");
 
-  // 1. DAY / NIGHT THEME 
   themeToggleBtn.addEventListener("click", function () {
     document.body.classList.toggle("night-theme");
     if (document.body.classList.contains("night-theme")) {
@@ -176,7 +147,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
-  // 2. MOBILE NAVIGATION MENU 
   mobileMenuBtn.addEventListener("click", function () {
     mainNav.classList.toggle("nav-open");
   });
@@ -187,13 +157,11 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
-  // Scroll to Cart Section when Header Cart Button 
   openCartBtn.addEventListener("click", function () {
     const checkoutSection = document.getElementById("cart-checkout");
     checkoutSection.scrollIntoView();
   });
 
-  // 3. RENDER MENU CARDS
   function renderMenu() {
     menuGrid.innerHTML = "";
     const searchText = menuSearchInput.value.toLowerCase().trim();
@@ -214,13 +182,12 @@ document.addEventListener("DOMContentLoaded", function () {
         card.className = "product-card";
 
         card.innerHTML =
-          '<img src="' + item.image + '" alt="' + item.name + '" class="product-img">' +
           '<div class="product-body">' +
             '<span class="product-category-badge">' + item.category.toUpperCase() + '</span>' +
             '<h3 class="product-title">' + item.name + '</h3>' +
             '<p class="product-desc">' + item.description + '</p>' +
             '<div class="product-footer">' +
-              '<span class="product-price">&#8377;' + item.price + '</span>' +
+              '<span class="product-price">₹' + item.price + '</span>' +
               '<button type="button" class="btn btn-small add-to-cart-btn" data-id="' + item.id + '" data-name="' + item.name + '" data-price="' + item.price + '">Add to Cart</button>' +
             '</div>' +
           '</div>';
@@ -236,7 +203,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   }
 
-  // Category Filter Button Clicks
   categoryFilterBar.addEventListener("click", function (event) {
     if (event.target.classList.contains("filter-btn")) {
       const buttons = categoryFilterBar.querySelectorAll(".filter-btn");
@@ -249,13 +215,12 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
-  // Search Input Keydown / Keyup Event
   menuSearchInput.addEventListener("keyup", function () {
     renderMenu();
   });
 
-  // 4. ADD TO CART 
-  function addToCart(itemName, itemPrice) {
+
+          function addToCart(itemName, itemPrice) {
     let existingIndex = -1;
 
     for (let i = 0; i < cart.length; i++) {
@@ -306,7 +271,7 @@ document.addEventListener("DOMContentLoaded", function () {
         row.innerHTML =
           '<div class="cart-item-info">' +
             '<strong>' + entry.name + '</strong>' +
-            '<span>&#8377;' + entry.price + ' x ' + entry.quantity + ' = &#8377;' + itemSubtotal + '</span>' +
+            '<span>₹' + entry.price + ' x ' + entry.quantity + ' = ₹' + itemSubtotal + '</span>' +
           '</div>' +
           '<div class="qty-controls">' +
             '<button type="button" class="qty-btn decrease-btn" data-index="' + i + '">-</button>' +
@@ -325,9 +290,7 @@ document.addEventListener("DOMContentLoaded", function () {
     cartGrandTotal.textContent = totalCost;
   }
 
-    // CART BUTTON ACTION 
   document.body.addEventListener("click", function (event) {
-    // Add to Cart Button
     if (event.target.classList.contains("add-to-cart-btn")) {
       const name = event.target.getAttribute("data-name");
       const price = parseInt(event.target.getAttribute("data-price"), 10);
@@ -340,14 +303,12 @@ document.addEventListener("DOMContentLoaded", function () {
       }, 900);
     }
 
-    // Increase Quantity (+)
     if (event.target.classList.contains("increase-btn")) {
       const index = parseInt(event.target.getAttribute("data-index"), 10);
       cart[index].quantity = cart[index].quantity + 1;
       updateCartDisplay();
     }
 
-    // Decrease Quantity (-)
     if (event.target.classList.contains("decrease-btn")) {
       const index = parseInt(event.target.getAttribute("data-index"), 10);
       if (cart[index].quantity > 1) {
@@ -358,14 +319,12 @@ document.addEventListener("DOMContentLoaded", function () {
       updateCartDisplay();
     }
 
-    
     if (event.target.classList.contains("remove-btn")) {
       const index = parseInt(event.target.getAttribute("data-index"), 10);
       cart.splice(index, 1);
       updateCartDisplay();
     }
   });
-
 
   sendWhatsappOrderBtn.addEventListener("click", function () {
     const custName = document.getElementById("custName").value.trim();
@@ -446,4 +405,4 @@ document.addEventListener("DOMContentLoaded", function () {
   renderMenu();
   updateCartDisplay();
 });
-
+                                  
