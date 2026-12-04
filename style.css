@@ -103,13 +103,6 @@ h1, h2, h3, h4, .brand-title {
   text-align: center;
 }
 
-.about-paragraph::first-letter {
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 1.55rem;
-  font-weight: 700;
-  color: #B77A50;
-}
-
 .btn {
   display: inline-block;
   padding: 12px 24px;
@@ -188,8 +181,8 @@ h1, h2, h3, h4, .brand-title {
 }
 
 .brand-logo {
-  width: 52px;
-  height: 52px;
+  width: 64px;
+  height: 64px;
   border-radius: 50%;
   object-fit: contain;
   background-color: #FFF6EA;
@@ -418,9 +411,10 @@ h1, h2, h3, h4, .brand-title {
 
 .product-img {
   width: 100%;
-  height: 220px;
-  object-fit: cover;
-  background-color: #F5D6D0;
+  height: 250px;
+  object-fit: contain;
+  background-color: #FFF6EA;
+  padding: 8px;
 }
 
 .product-body {
@@ -466,8 +460,7 @@ h1, h2, h3, h4, .brand-title {
   font-size: 1.15rem;
   font-weight: 700;
   color: #B77A50;
-}
-
+  }
 
 .menu-controls {
   display: flex;
@@ -608,17 +601,6 @@ h1, h2, h3, h4, .brand-title {
   padding: 22px;
 }
 
-.placeholder-badge {
-  display: inline-block;
-  font-size: 0.72rem;
-  font-weight: 700;
-  background-color: #F5D6D0;
-  color: #482719;
-  padding: 3px 8px;
-  border-radius: 6px;
-  margin-bottom: 10px;
-}
-
 .review-text {
   font-style: italic;
   color: #482719;
@@ -654,7 +636,14 @@ h1, h2, h3, h4, .brand-title {
 .panel-note {
   font-size: 0.88rem;
   color: #806B65;
-  margin-bottom: 18px;
+  margin-bottom: 12px;
+}
+
+.cart-note {
+  font-size: 0.86rem;
+  color: #806B65;
+  margin-bottom: 16px;
+  font-style: italic;
 }
 
 .cart-items-list {
@@ -850,9 +839,10 @@ h1, h2, h3, h4, .brand-title {
 }
 
 .footer-logo {
-  width: 60px;
-  height: 60px;
+  width: 76px;
+  height: 76px;
   border-radius: 50%;
+  object-fit: contain;
   background-color: #FFF6EA;
   margin-bottom: 10px;
 }
@@ -920,6 +910,7 @@ body.night-theme .hero-description,
 body.night-theme .product-desc,
 body.night-theme .why-card p,
 body.night-theme .panel-note,
+body.night-theme .cart-note,
 body.night-theme .contact-card p,
 body.night-theme .photo-caption,
 body.night-theme .banner-note {
@@ -959,13 +950,16 @@ body.night-theme .main-nav {
   border-color: #A66C75;
 }
 
+body.night-theme .product-img {
+  background-color: #30201F;
+}
+
 body.night-theme .why-card:nth-of-type(even) {
   background-color: #30201F;
 }
 
 body.night-theme .editorial-tag,
 body.night-theme .product-category-badge,
-body.night-theme .placeholder-badge,
 body.night-theme .flavours-banner,
 body.night-theme .values-list li {
   background-color: #49302F;
@@ -1078,5 +1072,4 @@ body.night-theme .nav-link:hover {
   .about-img {
     height: 410px;
   }
-  }
-  
+}
