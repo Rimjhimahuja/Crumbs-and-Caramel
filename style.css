@@ -412,9 +412,8 @@ h1, h2, h3, h4, .brand-title {
 .product-img {
   width: 100%;
   height: 250px;
-  object-fit: contain;
+  object-fit: cover;
   background-color: #FFF6EA;
-  padding: 8px;
 }
 
 .product-body {
