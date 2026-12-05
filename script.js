@@ -326,6 +326,11 @@ let activeCategory = "all";
     }
   });
 
+        const todayStr = new Date().toISOString().split("T")[0];
+  document.getElementById("orderDate").setAttribute("min", todayStr);
+  document.getElementById("enquiryDate").setAttribute("min", todayStr);
+        
+        
   sendWhatsappOrderBtn.addEventListener("click", function () {
     const custName = document.getElementById("custName").value.trim();
     const custPhone = document.getElementById("custPhone").value.trim();
@@ -351,6 +356,11 @@ let activeCategory = "all";
       return;
     }
 
+    if (orderDate < todayStr) {
+      orderFeedbackMsg.textContent = "Please select today or a future date for your order.";
+      return;
+    }
+    
     orderFeedbackMsg.textContent = "Opening WhatsApp so you can review and send your order...";
 
     let itemsText = "";
@@ -371,7 +381,7 @@ let activeCategory = "all";
       "Special Instructions: " + (orderNotes === "" ? "None" : orderNotes) + "\n\n" +
       "Selected Items:\n" + itemsText + "\n" +
       "Estimated Total: Rs. " + grandTotal + "\n\n" +
-      "(Please confirm availability and final order details.)";
+      "(Please confirm availability and final order details)";
 
     const waUrl = "https://wa.me/" + OWNER_WHATSAPP_NUMBER + "?text=" + encodeURIComponent(fullMessage);
     window.open(waUrl, "_blank");
@@ -389,8 +399,13 @@ let activeCategory = "all";
       return;
     }
 
+    if (enquiryDate < todayStr) {
+  alert("Please select today or a future date for your event.");
+  return;
+  }
+    
     enquiryFeedbackMsg.textContent = "Opening WhatsApp with your custom cake enquiry...";
-
+  
     const enquiryText =
       "Hello Crumbs & Caramel! I have a Custom Cake Enquiry:\n\n" +
       "Name: " + enquiryName + "\n" +
@@ -405,4 +420,3 @@ let activeCategory = "all";
   renderMenu();
   updateCartDisplay();
 });
-                                  
