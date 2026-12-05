@@ -15,7 +15,8 @@ Files Included:
 - images/    : Bakery logo and original 1:1 product photos
 
 How to View the Website:
-Open index.html in any modern web browser, or visit the live GitHub Pages link.
+Open index.html in any modern web browser, or visit the live GitHub Pages link below 
+https://rimjhimahuja.github.io/Crumbs-and-Caramel/
 
 Contact Details:
 - Brand     : Crumbs & Caramel — Desserts & More
