@@ -34,7 +34,7 @@ const menuItems = [
     id: "cake-biscoff-truffle",
     name: "Biscoff Truffle Cake",
     category: "cakes",
-    price: 500,
+    price: 600,
     description: "Decadent chocolate truffle blended with caramelized Biscoff."
   },
   {
@@ -62,7 +62,7 @@ const menuItems = [
     id: "cake-chocolate",
     name: "Chocolate Cake",
     category: "cakes",
-    price: 450,
+    price: 480,
     description: "All-time favourite moist chocolate cake with smooth cocoa frosting."
   },
   {
